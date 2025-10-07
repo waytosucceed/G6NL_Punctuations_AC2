@@ -1,0 +1,205 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Which punctuation mark is used to separate items in an address?",
+    "options": [
+      "Full stop",
+      "Comma",
+      "Exclamation mark",
+      "Question mark"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "What punctuation should be used at the end of this sentence: \"Please turn off the lights when you leave\"",
+    "options": [
+      "Full stop",
+      "Comma",
+      "Exclamation mark",
+      "Question mark"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "What punctuation should be used at the end of this sentence: \"Do you know where the library is\"",
+    "options": [
+      "Full stop",
+      "Comma",
+      "Exclamation mark",
+      "Question mark"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "What punctuation should be used at the end of this sentence: \"Be careful\"",
+    "options": [
+      "Full stop",
+      "Comma",
+      "Exclamation mark",
+      "Question mark"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "What punctuation should be used at the end of this sentence: \"How dare you\"",
+    "options": [
+      "Full stop",
+      "Comma",
+      "Exclamation mark",
+      "Question mark"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Stop ___ Look ___ Listen ___",
+    "options": [
+      "! ! !",
+      "! . ?",
+      "! , !",
+      ", , ,"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "The concert was loud _______ exciting _______ and unforgettable.",
+    "options": [
+      ", .",
+      ", ,",
+      "! .",
+      ", ?"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Can you believe it _______ We won the championship _______",
+    "options": [
+      "! ?",
+      "? !",
+      ", !",
+      "? ,"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "What punctuation should be used at the end of this sentence: \"How beautiful the sunset is\"",
+    "options": [
+      "Full stop",
+      "Comma",
+      "Exclamation mark",
+      "Question mark"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Which punctuation mark is used after a direct address?",
+    "options": [
+      "Full stop",
+      "Comma",
+      "Exclamation mark",
+      "Question mark"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "The teacher asked, \"Who can tell me what comes at the end of a question _______\"",
+    "options": [
+      ".",
+      "?"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "After the long hike _______ we were all exhausted.",
+    "options": [
+      "!",
+      ","
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "The movie ended _______ The credits began to roll.",
+    "options": [
+      ",",
+      "."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "Please bring the following items: pencils _______ paper, and erasers.",
+    "options": [
+      "!",
+      ",",
+      "."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Are you coming to the party _______",
+    "options": [
+      "?",
+      "!"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "Fill in the blank: A _________ is used to indicate a short pause in a sentence.",
+    "options": [
+      "comma",
+      "full stop"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "A full stop can be used in the middle of a sentence.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "A comma is always used to separate a city and state.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "Fill in the blank: A _________ is used to separate the day from the year in a date.",
+    "options": [
+      "exclamation mark",
+      "comma"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "Which punctuation mark is used after a person's title and name?",
+    "options": [
+      "Full stop",
+      "Comma",
+      "Exclamation mark",
+      "Question mark"
+    ],
+    "correct": 0
+  }
+]
